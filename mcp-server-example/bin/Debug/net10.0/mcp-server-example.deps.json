@@ -1,0 +1,146 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "mcp-server-example/1.0.0": {
+        "dependencies": {
+          "ChilliCream.ModelContextProtocol.AspNetCore": "1.2.0",
+          "ChilliCream.ModelContextProtocol.Core": "1.2.0",
+          "ProgrammaticMcp": "0.1.0",
+          "WeShare.Agent.Mcp.Abstractions": "2.0.0"
+        },
+        "runtime": {
+          "mcp-server-example.dll": {}
+        }
+      },
+      "ChilliCream.ModelContextProtocol/1.2.0": {
+        "dependencies": {
+          "ChilliCream.ModelContextProtocol.Core": "1.2.0"
+        },
+        "runtime": {
+          "lib/net10.0/ChilliCream.ModelContextProtocol.dll": {
+            "assemblyVersion": "1.2.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "ChilliCream.ModelContextProtocol.AspNetCore/1.2.0": {
+        "dependencies": {
+          "ChilliCream.ModelContextProtocol": "1.2.0"
+        },
+        "runtime": {
+          "lib/net10.0/ChilliCream.ModelContextProtocol.AspNetCore.dll": {
+            "assemblyVersion": "1.2.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "ChilliCream.ModelContextProtocol.Core/1.2.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "10.4.1"
+        },
+        "runtime": {
+          "lib/net10.0/ChilliCream.ModelContextProtocol.Core.dll": {
+            "assemblyVersion": "1.2.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI.Abstractions/10.4.1": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.AI.Abstractions.dll": {
+            "assemblyVersion": "10.4.0.0",
+            "fileVersion": "10.400.126.16803"
+          }
+        }
+      },
+      "ProgrammaticMcp/0.1.0": {
+        "runtime": {
+          "lib/net10.0/ProgrammaticMcp.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      },
+      "WeShare.Agent.Abstractions/2.0.0": {
+        "runtime": {
+          "lib/net10.0/WeShare.Agent.Abstractions.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      },
+      "WeShare.Agent.Mcp.Abstractions/2.0.0": {
+        "dependencies": {
+          "WeShare.Agent.Abstractions": "2.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/WeShare.Agent.Mcp.Abstractions.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "mcp-server-example/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ChilliCream.ModelContextProtocol/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eOhF/c6r2X193Ewj6Qqb9qNVZf6edG3p0HtTI/7WYvZioSGW068jy/XC/ildH6LTtjRROmVcb42jYkIe7bL2UA==",
+      "path": "chillicream.modelcontextprotocol/1.2.0",
+      "hashPath": "chillicream.modelcontextprotocol.1.2.0.nupkg.sha512"
+    },
+    "ChilliCream.ModelContextProtocol.AspNetCore/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X0qzzVqF7Tvo1Lz4vDhXGfaOpaeRO+c5iVUzNt6cgfhqXP4QUvrIMLj4ys5ki8o9FVB6yNg0sSleippK365C7g==",
+      "path": "chillicream.modelcontextprotocol.aspnetcore/1.2.0",
+      "hashPath": "chillicream.modelcontextprotocol.aspnetcore.1.2.0.nupkg.sha512"
+    },
+    "ChilliCream.ModelContextProtocol.Core/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yJEZ7X4hCnv5ym0s85NKAFNpZcZIjpcsu+NlfpGhxBHbHq4K52SsEqMX2qg2A/7YGgNOrwQS/YQPbulCuQdDWw==",
+      "path": "chillicream.modelcontextprotocol.core/1.2.0",
+      "hashPath": "chillicream.modelcontextprotocol.core.1.2.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI.Abstractions/10.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZxhU/wg9BOc3ohibhLl18toPLWm96ysQoE+3OhCgrZ0TUPZd7bsUmGteeatz08yweyuPIEhtyUzEZTF+3bMWEQ==",
+      "path": "microsoft.extensions.ai.abstractions/10.4.1",
+      "hashPath": "microsoft.extensions.ai.abstractions.10.4.1.nupkg.sha512"
+    },
+    "ProgrammaticMcp/0.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pj9JM5BtbH/JAFUPENlQh2ZuwzcKPtX/JWZcmKIIFth8J+SfexUZT9G6lKZOah2zHVc4pjqKt55WGdSl2ZPMCA==",
+      "path": "programmaticmcp/0.1.0",
+      "hashPath": "programmaticmcp.0.1.0.nupkg.sha512"
+    },
+    "WeShare.Agent.Abstractions/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SH8KhfJ5QCateakwMeLL8hVmDwywG9ivl+9Uutfa5PeNNCHtUqTAvt7bAO+TcZiKjugOUuobUq2QjY5EaoedPg==",
+      "path": "weshare.agent.abstractions/2.0.0",
+      "hashPath": "weshare.agent.abstractions.2.0.0.nupkg.sha512"
+    },
+    "WeShare.Agent.Mcp.Abstractions/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hXWBr+qXixHHXUzATLb6QgSjsgNbqa921G4ohzrqn6u5anzmpMTHm7W83r5xKa68QVHnYhHrpqz62NDeLurBxw==",
+      "path": "weshare.agent.mcp.abstractions/2.0.0",
+      "hashPath": "weshare.agent.mcp.abstractions.2.0.0.nupkg.sha512"
+    }
+  }
+}
